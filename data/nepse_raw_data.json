@@ -1,0 +1,49 @@
+{
+  "url": "https://www.nepalstock.com/",
+  "market_summary": {
+    "TOTAL TURNOVER RS": "3,439,068,392.77",
+    "TOTAL TRADED SHARES": "7,734,012",
+    "TOTAL TRANSACTIONS": "62,025",
+    "TOTAL SCRIPS TRADED": "335",
+    "TOTAL MARKET CAPITALIZATION RS": "4,626,923,180,812.5",
+    "TOTAL FLOAT MARKET CAPITALIZATION RS": "1,543,702,857,147.5"
+  },
+  "index": {
+    "index": "2,712.86",
+    "change": "8.78",
+    "change_percent": "0.32%",
+    "market_status": "MARKET CLOSED",
+    "market_date": "May 5 | 2:59 PM",
+    "summary": {
+      "Total Turnover Rs": "3,439,068,392.77",
+      "Total Traded Shares": "7,734,012"
+    }
+  },
+  "top_10": [
+    {
+      "symbol": "ULHC",
+      "turnover": "538.00",
+      "price": "54.00"
+    },
+    {
+      "symbol": "SOHL",
+      "turnover": "718.50",
+      "price": "50.50"
+    },
+    {
+      "symbol": "DLBS",
+      "turnover": "1,354.00",
+      "price": "89.00"
+    },
+    {
+      "symbol": "RBBD2088",
+      "turnover": "1,123.50",
+      "price": "53.50"
+    },
+    {
+      "symbol": "JHAPA",
+      "turnover": "1,770.00",
+      "price": "81.00"
+    }
+  ]
+}
